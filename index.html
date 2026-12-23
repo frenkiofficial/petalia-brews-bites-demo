@@ -1,0 +1,115 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petalia brews &amp; bites — Coffee, Matcha, Boba &amp; Pastries in Lakeway, Austin</title>
+  <meta name="description" content="Concept demo website for Petalia brews & bites: coffee, matcha, boba, fresh pastries, hours, directions, and the Petalia Card.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-banner">Concept demo prepared for Petalia brews &amp; bites — not the official website yet.</div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Petalia brews and bites home">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span>Petalia <small>brews &amp; bites</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a href="#card">Petalia Card</a>
+    </nav>
+    <a class="header-call" id="header-call" href="#">Call</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Lakeway · Austin, Texas</p>
+        <h1>Coffee, matcha, boba, and pastries worth the drive.</h1>
+        <p class="hero-text" id="hero-tagline"></p>
+        <div class="hero-actions">
+          <a class="button primary" href="#menu">See the menu</a>
+          <a class="button ghost" id="directions-link" href="#" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong id="rating"></strong> ★</span>
+          <span id="reviews"></span>
+          <span class="open-status" id="open-status">Checking hours…</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="cup">
+          <div class="cup-lid"></div>
+          <div class="cup-body">
+            <span class="cup-label">Petalia</span>
+            <span class="cup-sub">brews &amp; bites</span>
+          </div>
+          <div class="straw"></div>
+        </div>
+        <div class="pastry pastry-one"></div>
+        <div class="pastry pastry-two"></div>
+        <div class="leaf leaf-one"></div>
+        <div class="leaf leaf-two"></div>
+      </div>
+    </section>
+
+    <section class="perks" id="perks" aria-label="Good to know"></section>
+
+    <section class="section" id="menu">
+      <div class="section-head">
+        <p class="eyebrow">Menu highlights</p>
+        <h2>Start with a favorite</h2>
+        <p>Tap a category to filter. Prices shown only where publicly listed; the full menu lives in the café.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button type="button" data-filter="all" class="active">All</button>
+        <button type="button" data-filter="coffee">Coffee</button>
+        <button type="button" data-filter="matcha">Matcha</button>
+        <button type="button" data-filter="boba">Boba</button>
+        <button type="button" data-filter="bakery">Bakery</button>
+      </div>
+      <div class="menu-grid" id="menu-grid"></div>
+      <p class="menu-count" id="menu-count" aria-live="polite"></p>
+    </section>
+
+    <section class="section split" id="card">
+      <div>
+        <p class="eyebrow">Petalia Card</p>
+        <h2>Ten stamps. One free drink.</h2>
+        <p>Try the loyalty card here: tap a stamp each visit and watch the reward unlock.</p>
+        <button type="button" class="button primary" id="stamp-button">Add a stamp</button>
+        <button type="button" class="button ghost" id="reset-stamps">Reset</button>
+        <p class="stamp-message" id="stamp-message" aria-live="polite">0 of 10 stamps collected.</p>
+      </div>
+      <div class="stamp-card" id="stamp-card" aria-label="Petalia Card stamps"></div>
+    </section>
+
+    <section class="section split" id="visit">
+      <div>
+        <p class="eyebrow">Visit us</p>
+        <h2>Find us on Ranch Road 620</h2>
+        <p id="address"></p>
+        <p><a id="phone-link" href="#"></a></p>
+        <p><a id="facebook-link" href="#" target="_blank" rel="noopener">Follow Petalia on Facebook</a></p>
+        <a class="button primary" id="directions-link-2" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <div class="hours-card">
+        <h3>Opening hours</h3>
+        <ul id="hours-list"></ul>
+        <p class="hours-note">Closed Tuesdays. Holiday hours may differ.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Petalia brews &amp; bites · Lakeway, Austin</p>
+    <p class="credit">Built by <a href="https://github.com/frenkiofficial" target="_blank" rel="noopener">@frenkiofficial</a></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
